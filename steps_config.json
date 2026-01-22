@@ -1,0 +1,497 @@
+[
+    {
+        "step_id": 1,
+        "name": "Click more",
+        "x": 1220,
+        "y": 696,
+        "wait": 1.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 2,
+        "name": "Click Li pass",
+        "x": 837,
+        "y": 407,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 3,
+        "name": "Click email",
+        "x": 754,
+        "y": 368,
+        "wait": 1.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 4,
+        "name": "Click to type email",
+        "x": 721,
+        "y": 366,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 5,
+        "name": "Type email",
+        "x": 304,
+        "y": 773,
+        "wait": 1.5,
+        "action": "type_email",
+        "data": ""
+    },
+    {
+        "step_id": 6,
+        "name": "Get code",
+        "x": 969,
+        "y": 431,
+        "wait": 1.5,
+        "action": "double_click",
+        "data": ""
+    },
+    {
+        "step_id": 7,
+        "name": "Switch to gmail",
+        "x": 103,
+        "y": 21,
+        "wait": 1.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 8,
+        "name": "click the email",
+        "x": 473,
+        "y": 294,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 9,
+        "name": "Copy",
+        "x": 393,
+        "y": 249,
+        "wait": 1.5,
+        "action": "copy",
+        "data": ""
+    },
+    {
+        "step_id": 10,
+        "name": "Back to CF",
+        "x": 1053,
+        "y": 840,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 11,
+        "name": "click for code",
+        "x": 767,
+        "y": 429,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 12,
+        "name": "type code",
+        "x": 377,
+        "y": 765,
+        "wait": 1.5,
+        "action": "paste",
+        "data": ""
+    },
+    {
+        "step_id": 13,
+        "name": "Log in",
+        "x": 819,
+        "y": 507,
+        "wait": 1.5,
+        "action": "double_click",
+        "data": ""
+    },
+    {
+        "step_id": 14,
+        "name": "Confirm",
+        "x": 657,
+        "y": 336,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 15,
+        "name": "Confirm",
+        "x": 833,
+        "y": 623,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 16,
+        "name": "Click for naming",
+        "x": 920,
+        "y": 422,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 17,
+        "name": "Type text",
+        "x": 509,
+        "y": 769,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 18,
+        "name": "Type email",
+        "x": 509,
+        "y": 769,
+        "wait": 1.5,
+        "action": "type_text",
+        "data": "asklj1432"
+    },
+    {
+        "step_id": 19,
+        "name": "Confirm",
+        "x": 971,
+        "y": 579,
+        "wait": 2.0,
+        "action": "double_click",
+        "data": ""
+    },
+    {
+        "step_id": 20,
+        "name": "Veteran",
+        "x": 1038,
+        "y": 455,
+        "wait": 1.8,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 21,
+        "name": "confirm",
+        "x": 922,
+        "y": 696,
+        "wait": 1.6,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 22,
+        "name": "Tap continue",
+        "x": 1020,
+        "y": 483,
+        "wait": 15.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 23,
+        "name": "Settings",
+        "x": 187,
+        "y": 74,
+        "wait": 2.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 24,
+        "name": "Exit",
+        "x": 1307,
+        "y": 742,
+        "wait": 2.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 25,
+        "name": "Confirm exit",
+        "x": 935,
+        "y": 576,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 26,
+        "name": "BR layout",
+        "x": 916,
+        "y": 382,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 27,
+        "name": "Confirm",
+        "x": 922,
+        "y": 696,
+        "wait": 1.6,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 28,
+        "name": "Inventory",
+        "x": 377,
+        "y": 765,
+        "wait": 1.5,
+        "action": "double_click",
+        "data": ""
+    },
+    {
+        "step_id": 29,
+        "name": "invent",
+        "x": 377,
+        "y": 765,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 30,
+        "name": "Equip",
+        "x": 1409,
+        "y": 354,
+        "wait": 1.6,
+        "action": "double_click",
+        "data": ""
+    },
+    {
+        "step_id": 31,
+        "name": "Bag 3",
+        "x": 529,
+        "y": 627,
+        "wait": 1.5,
+        "action": "double_click",
+        "data": ""
+    },
+    {
+        "step_id": 32,
+        "name": "QE",
+        "x": 788,
+        "y": 574,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 33,
+        "name": "Back",
+        "x": 181,
+        "y": 75,
+        "wait": 1.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 34,
+        "name": "RM",
+        "x": 1285,
+        "y": 638,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 35,
+        "name": "Match",
+        "x": 1343,
+        "y": 765,
+        "wait": 1.5,
+        "action": "double_click",
+        "data": ""
+    },
+    {
+        "step_id": 36,
+        "name": "Later",
+        "x": 665,
+        "y": 578,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 37,
+        "name": "Back again",
+        "x": 183,
+        "y": 73,
+        "wait": 1.6,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 38,
+        "name": "Tap 2x",
+        "x": 984,
+        "y": 478,
+        "wait": 1.5,
+        "action": "double_click",
+        "data": ""
+    },
+    {
+        "step_id": 39,
+        "name": "Back againss",
+        "x": 193,
+        "y": 70,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 40,
+        "name": "tap again",
+        "x": 953,
+        "y": 479,
+        "wait": 1.6,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 41,
+        "name": "Ex",
+        "x": 1344,
+        "y": 162,
+        "wait": 1.6,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 42,
+        "name": "event",
+        "x": 337,
+        "y": 312,
+        "wait": 1.6,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 43,
+        "name": "Invite",
+        "x": 323,
+        "y": 397,
+        "wait": 1.6,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 44,
+        "name": "Click",
+        "x": 750,
+        "y": 737,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 45,
+        "name": "Click",
+        "x": 657,
+        "y": 766,
+        "wait": 1.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 46,
+        "name": "type code",
+        "x": 657,
+        "y": 766,
+        "wait": 1.5,
+        "action": "type_text",
+        "data": "UAFFVALCU"
+    },
+    {
+        "step_id": 47,
+        "name": "OK!",
+        "x": 1448,
+        "y": 769,
+        "wait": 2.0,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 48,
+        "name": "Confirm",
+        "x": 1380,
+        "y": 737,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 49,
+        "name": "Back again",
+        "x": 192,
+        "y": 71,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 50,
+        "name": "ex again",
+        "x": 1414,
+        "y": 67,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 51,
+        "name": "Settings",
+        "x": 1308,
+        "y": 743,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 52,
+        "name": "Log out",
+        "x": 936,
+        "y": 576,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 53,
+        "name": "New step",
+        "x": 969,
+        "y": 840,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 54,
+        "name": "New step",
+        "x": 311,
+        "y": 185,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    },
+    {
+        "step_id": 55,
+        "name": "New step",
+        "x": 1053,
+        "y": 840,
+        "wait": 1.5,
+        "action": "click",
+        "data": ""
+    }
+]

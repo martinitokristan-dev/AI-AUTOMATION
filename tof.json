@@ -1,0 +1,228 @@
+[
+    {
+        "type": "click",
+        "x": 298,
+        "y": 879,
+        "button": "left",
+        "timestamp": 0.41,
+        "wait": 0
+    },
+    {
+        "type": "key",
+        "key": "caps_lock",
+        "timestamp": 1.2,
+        "wait": 0.79
+    },
+    {
+        "type": "type",
+        "key": "j",
+        "timestamp": 1.42,
+        "wait": 0.22
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 1.56,
+        "wait": 0.14
+    },
+    {
+        "type": "type",
+        "key": "n",
+        "timestamp": 1.68,
+        "wait": 0.12
+    },
+    {
+        "type": "type",
+        "key": "r",
+        "timestamp": 1.88,
+        "wait": 0.2
+    },
+    {
+        "type": "type",
+        "key": "e",
+        "timestamp": 1.93,
+        "wait": 0.05
+    },
+    {
+        "type": "type",
+        "key": "y",
+        "timestamp": 2.18,
+        "wait": 0.25
+    },
+    {
+        "type": "key",
+        "key": "space",
+        "timestamp": 2.29,
+        "wait": 0.11
+    },
+    {
+        "type": "type",
+        "key": "p",
+        "timestamp": 2.41,
+        "wait": 0.12
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 2.49,
+        "wait": 0.08
+    },
+    {
+        "type": "type",
+        "key": "l",
+        "timestamp": 2.58,
+        "wait": 0.09
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 2.66,
+        "wait": 0.08
+    },
+    {
+        "type": "type",
+        "key": "u",
+        "timestamp": 2.83,
+        "wait": 0.17
+    },
+    {
+        "type": "type",
+        "key": "t",
+        "timestamp": 2.92,
+        "wait": 0.09
+    },
+    {
+        "type": "type",
+        "key": "o",
+        "timestamp": 3.09,
+        "wait": 0.17
+    },
+    {
+        "type": "type",
+        "key": "g",
+        "timestamp": 3.26,
+        "wait": 0.17
+    },
+    {
+        "type": "key",
+        "key": "space",
+        "timestamp": 3.46,
+        "wait": 0.2
+    },
+    {
+        "type": "type",
+        "key": "o",
+        "timestamp": 3.59,
+        "wait": 0.13
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 3.78,
+        "wait": 0.19
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 3.86,
+        "wait": 0.08
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 3.95,
+        "wait": 0.09
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 4.02,
+        "wait": 0.07
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 4.1,
+        "wait": 0.08
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 4.17,
+        "wait": 0.07
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 4.25,
+        "wait": 0.08
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 4.33,
+        "wait": 0.08
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 4.37,
+        "wait": 0.04
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 4.48,
+        "wait": 0.11
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 4.51,
+        "wait": 0.03
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 4.63,
+        "wait": 0.12
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 4.64,
+        "wait": 0.01
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 4.73,
+        "wait": 0.09
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 4.77,
+        "wait": 0.04
+    },
+    {
+        "type": "key",
+        "key": "space",
+        "timestamp": 5.97,
+        "wait": 1.2
+    },
+    {
+        "type": "key",
+        "key": "enter",
+        "timestamp": 6.46,
+        "wait": 0.49
+    },
+    {
+        "type": "click",
+        "x": 1296,
+        "y": 637,
+        "button": "left",
+        "timestamp": 10.55,
+        "wait": 4.09
+    }
+]

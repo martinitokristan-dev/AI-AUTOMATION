@@ -1,0 +1,781 @@
+[
+    {
+        "type": "click",
+        "x": 1073,
+        "y": 529,
+        "button": "left",
+        "timestamp": 2.52,
+        "wait": 0
+    },
+    {
+        "type": "click",
+        "x": 1013,
+        "y": 462,
+        "button": "left",
+        "timestamp": 3.85,
+        "wait": 1.33
+    },
+    {
+        "type": "click",
+        "x": 878,
+        "y": 939,
+        "button": "left",
+        "timestamp": 6.52,
+        "wait": 2.67
+    },
+    {
+        "type": "type",
+        "key": "g",
+        "timestamp": 7.01,
+        "wait": 0.49
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 7.11,
+        "wait": 0.1
+    },
+    {
+        "type": "type",
+        "key": "m",
+        "timestamp": 7.27,
+        "wait": 0.16
+    },
+    {
+        "type": "type",
+        "key": "i",
+        "timestamp": 7.41,
+        "wait": 0.14
+    },
+    {
+        "type": "type",
+        "key": "n",
+        "timestamp": 7.52,
+        "wait": 0.11
+    },
+    {
+        "type": "type",
+        "key": "d",
+        "timestamp": 7.97,
+        "wait": 0.45
+    },
+    {
+        "type": "type",
+        "key": "o",
+        "timestamp": 8.1,
+        "wait": 0.13
+    },
+    {
+        "type": "type",
+        "key": "s",
+        "timestamp": 8.3,
+        "wait": 0.2
+    },
+    {
+        "type": "type",
+        "key": "8",
+        "timestamp": 9.44,
+        "wait": 1.14
+    },
+    {
+        "type": "key",
+        "key": "shift_r",
+        "timestamp": 9.73,
+        "wait": 0.29
+    },
+    {
+        "type": "type",
+        "key": "+",
+        "timestamp": 9.93,
+        "wait": 0.2
+    },
+    {
+        "type": "type",
+        "key": "5",
+        "timestamp": 11.11,
+        "wait": 1.18
+    },
+    {
+        "type": "type",
+        "key": "0",
+        "timestamp": 11.54,
+        "wait": 0.43
+    },
+    {
+        "type": "key",
+        "key": "shift",
+        "timestamp": 12.1,
+        "wait": 0.56
+    },
+    {
+        "type": "type",
+        "key": "@",
+        "timestamp": 12.46,
+        "wait": 0.36
+    },
+    {
+        "type": "type",
+        "key": "g",
+        "timestamp": 12.71,
+        "wait": 0.25
+    },
+    {
+        "type": "type",
+        "key": "m",
+        "timestamp": 12.8,
+        "wait": 0.09
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 12.9,
+        "wait": 0.1
+    },
+    {
+        "type": "type",
+        "key": "i",
+        "timestamp": 12.98,
+        "wait": 0.08
+    },
+    {
+        "type": "type",
+        "key": "l",
+        "timestamp": 13.19,
+        "wait": 0.21
+    },
+    {
+        "type": "type",
+        "key": ".",
+        "timestamp": 13.62,
+        "wait": 0.43
+    },
+    {
+        "type": "type",
+        "key": "c",
+        "timestamp": 13.83,
+        "wait": 0.21
+    },
+    {
+        "type": "type",
+        "key": "o",
+        "timestamp": 13.98,
+        "wait": 0.15
+    },
+    {
+        "type": "type",
+        "key": "m",
+        "timestamp": 14.07,
+        "wait": 0.09
+    },
+    {
+        "type": "click",
+        "x": 1225,
+        "y": 530,
+        "button": "left",
+        "timestamp": 15.91,
+        "wait": 1.84
+    },
+    {
+        "type": "click",
+        "x": 1225,
+        "y": 530,
+        "button": "left",
+        "timestamp": 16.45,
+        "wait": 0.54
+    },
+    {
+        "type": "click",
+        "x": 116,
+        "y": 26,
+        "button": "left",
+        "timestamp": 19.47,
+        "wait": 3.02
+    },
+    {
+        "type": "click",
+        "x": 701,
+        "y": 347,
+        "button": "left",
+        "timestamp": 21.82,
+        "wait": 2.35
+    },
+    {
+        "type": "click",
+        "x": 481,
+        "y": 314,
+        "button": "left",
+        "timestamp": 23.13,
+        "wait": 1.31
+    },
+    {
+        "type": "double_click",
+        "x": 481,
+        "y": 314,
+        "button": "left",
+        "timestamp": 23.51,
+        "wait": 0.38
+    },
+    {
+        "type": "hotkey",
+        "keys": "ctrl+c",
+        "action": "copy",
+        "timestamp": 24.73,
+        "wait": 1.22
+    },
+    {
+        "type": "hotkey",
+        "keys": "ctrl+c",
+        "action": "copy",
+        "timestamp": 24.91,
+        "wait": 0.18
+    },
+    {
+        "type": "click",
+        "x": 386,
+        "y": 240,
+        "button": "left",
+        "timestamp": 25.79,
+        "wait": 0.88
+    },
+    {
+        "type": "click",
+        "x": 641,
+        "y": 221,
+        "button": "left",
+        "timestamp": 26.99,
+        "wait": 1.2
+    },
+    {
+        "type": "click",
+        "x": 1457,
+        "y": 169,
+        "button": "left",
+        "timestamp": 28.26,
+        "wait": 1.27
+    },
+    {
+        "type": "click",
+        "x": 993,
+        "y": 540,
+        "button": "left",
+        "timestamp": 29.15,
+        "wait": 0.89
+    },
+    {
+        "type": "click",
+        "x": 812,
+        "y": 950,
+        "button": "left",
+        "timestamp": 30.27,
+        "wait": 1.12
+    },
+    {
+        "type": "hotkey",
+        "keys": "ctrl+v",
+        "action": "paste",
+        "timestamp": 30.66,
+        "wait": 0.39
+    },
+    {
+        "type": "click",
+        "x": 1008,
+        "y": 619,
+        "button": "left",
+        "timestamp": 31.24,
+        "wait": 0.58
+    },
+    {
+        "type": "click",
+        "x": 1008,
+        "y": 619,
+        "button": "left",
+        "timestamp": 31.75,
+        "wait": 0.51
+    },
+    {
+        "type": "click",
+        "x": 846,
+        "y": 418,
+        "button": "left",
+        "timestamp": 34.38,
+        "wait": 2.63
+    },
+    {
+        "type": "click",
+        "x": 1083,
+        "y": 763,
+        "button": "left",
+        "timestamp": 35.28,
+        "wait": 0.9
+    },
+    {
+        "type": "click",
+        "x": 1073,
+        "y": 521,
+        "button": "left",
+        "timestamp": 39.23,
+        "wait": 3.95
+    },
+    {
+        "type": "click",
+        "x": 873,
+        "y": 933,
+        "button": "left",
+        "timestamp": 40.28,
+        "wait": 1.05
+    },
+    {
+        "type": "type",
+        "key": "h",
+        "timestamp": 41.19,
+        "wait": 0.91
+    },
+    {
+        "type": "type",
+        "key": "e",
+        "timestamp": 41.53,
+        "wait": 0.34
+    },
+    {
+        "type": "type",
+        "key": "l",
+        "timestamp": 41.74,
+        "wait": 0.21
+    },
+    {
+        "type": "type",
+        "key": "l",
+        "timestamp": 41.88,
+        "wait": 0.14
+    },
+    {
+        "type": "type",
+        "key": "o",
+        "timestamp": 42.1,
+        "wait": 0.22
+    },
+    {
+        "type": "type",
+        "key": "1",
+        "timestamp": 42.44,
+        "wait": 0.34
+    },
+    {
+        "type": "type",
+        "key": "2",
+        "timestamp": 42.56,
+        "wait": 0.12
+    },
+    {
+        "type": "type",
+        "key": "6",
+        "timestamp": 42.89,
+        "wait": 0.33
+    },
+    {
+        "type": "type",
+        "key": "4",
+        "timestamp": 43.16,
+        "wait": 0.27
+    },
+    {
+        "type": "type",
+        "key": "4",
+        "timestamp": 43.42,
+        "wait": 0.26
+    },
+    {
+        "type": "click",
+        "x": 1266,
+        "y": 693,
+        "button": "left",
+        "timestamp": 44.4,
+        "wait": 0.98
+    },
+    {
+        "type": "double_click",
+        "x": 1266,
+        "y": 693,
+        "button": "left",
+        "timestamp": 44.84,
+        "wait": 0.44
+    },
+    {
+        "type": "click",
+        "x": 1264,
+        "y": 511,
+        "button": "left",
+        "timestamp": 47.28,
+        "wait": 2.44
+    },
+    {
+        "type": "click",
+        "x": 1155,
+        "y": 877,
+        "button": "left",
+        "timestamp": 48.35,
+        "wait": 1.07
+    },
+    {
+        "type": "click",
+        "x": 540,
+        "y": 471,
+        "button": "left",
+        "timestamp": 61.78,
+        "wait": 13.43
+    },
+    {
+        "type": "click",
+        "x": 259,
+        "y": 97,
+        "button": "left",
+        "timestamp": 62.65,
+        "wait": 0.87
+    },
+    {
+        "type": "click",
+        "x": 1651,
+        "y": 914,
+        "button": "left",
+        "timestamp": 64.55,
+        "wait": 1.9
+    },
+    {
+        "type": "click",
+        "x": 1190,
+        "y": 721,
+        "button": "left",
+        "timestamp": 65.73,
+        "wait": 1.18
+    },
+    {
+        "type": "click",
+        "x": 1131,
+        "y": 464,
+        "button": "left",
+        "timestamp": 89.15,
+        "wait": 23.42
+    },
+    {
+        "type": "click",
+        "x": 1220,
+        "y": 853,
+        "button": "left",
+        "timestamp": 89.94,
+        "wait": 0.79
+    },
+    {
+        "type": "click",
+        "x": 565,
+        "y": 949,
+        "button": "left",
+        "timestamp": 91.1,
+        "wait": 1.16
+    },
+    {
+        "type": "click",
+        "x": 563,
+        "y": 949,
+        "button": "left",
+        "timestamp": 91.56,
+        "wait": 0.46
+    },
+    {
+        "type": "click",
+        "x": 563,
+        "y": 949,
+        "button": "left",
+        "timestamp": 92.18,
+        "wait": 0.62
+    },
+    {
+        "type": "click",
+        "x": 1752,
+        "y": 431,
+        "button": "left",
+        "timestamp": 93.57,
+        "wait": 1.39
+    },
+    {
+        "type": "click",
+        "x": 1753,
+        "y": 433,
+        "button": "left",
+        "timestamp": 93.94,
+        "wait": 0.37
+    },
+    {
+        "type": "click",
+        "x": 673,
+        "y": 771,
+        "button": "left",
+        "timestamp": 95.16,
+        "wait": 1.22
+    },
+    {
+        "type": "click",
+        "x": 674,
+        "y": 773,
+        "button": "left",
+        "timestamp": 95.35,
+        "wait": 0.19
+    },
+    {
+        "type": "click",
+        "x": 1005,
+        "y": 714,
+        "button": "left",
+        "timestamp": 96.12,
+        "wait": 0.77
+    },
+    {
+        "type": "click",
+        "x": 266,
+        "y": 96,
+        "button": "left",
+        "timestamp": 97.25,
+        "wait": 1.13
+    },
+    {
+        "type": "click",
+        "x": 1556,
+        "y": 780,
+        "button": "left",
+        "timestamp": 101.37,
+        "wait": 4.12
+    },
+    {
+        "type": "click",
+        "x": 1623,
+        "y": 950,
+        "button": "left",
+        "timestamp": 102.79,
+        "wait": 1.42
+    },
+    {
+        "type": "click",
+        "x": 1624,
+        "y": 950,
+        "button": "left",
+        "timestamp": 103.32,
+        "wait": 0.53
+    },
+    {
+        "type": "click",
+        "x": 870,
+        "y": 703,
+        "button": "left",
+        "timestamp": 104.29,
+        "wait": 0.97
+    },
+    {
+        "type": "click",
+        "x": 274,
+        "y": 98,
+        "button": "left",
+        "timestamp": 105.16,
+        "wait": 0.87
+    },
+    {
+        "type": "click",
+        "x": 966,
+        "y": 728,
+        "button": "left",
+        "timestamp": 106.32,
+        "wait": 1.16
+    },
+    {
+        "type": "click",
+        "x": 966,
+        "y": 728,
+        "button": "left",
+        "timestamp": 107.42,
+        "wait": 1.1
+    },
+    {
+        "type": "click",
+        "x": 255,
+        "y": 103,
+        "button": "left",
+        "timestamp": 108.35,
+        "wait": 0.93
+    },
+    {
+        "type": "click",
+        "x": 1057,
+        "y": 695,
+        "button": "left",
+        "timestamp": 109.45,
+        "wait": 1.1
+    },
+    {
+        "type": "click",
+        "x": 1699,
+        "y": 201,
+        "button": "left",
+        "timestamp": 111.03,
+        "wait": 1.58
+    },
+    {
+        "type": "click",
+        "x": 411,
+        "y": 395,
+        "button": "left",
+        "timestamp": 111.97,
+        "wait": 0.94
+    },
+    {
+        "type": "click",
+        "x": 451,
+        "y": 500,
+        "button": "left",
+        "timestamp": 114.18,
+        "wait": 2.21
+    },
+    {
+        "type": "click",
+        "x": 1080,
+        "y": 933,
+        "button": "left",
+        "timestamp": 115.64,
+        "wait": 1.46
+    },
+    {
+        "type": "click",
+        "x": 988,
+        "y": 942,
+        "button": "left",
+        "timestamp": 116.52,
+        "wait": 0.88
+    },
+    {
+        "type": "key",
+        "key": "caps_lock",
+        "timestamp": 117.66,
+        "wait": 1.14
+    },
+    {
+        "type": "type",
+        "key": "u",
+        "timestamp": 118.49,
+        "wait": 0.83
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 118.68,
+        "wait": 0.19
+    },
+    {
+        "type": "type",
+        "key": "f",
+        "timestamp": 118.88,
+        "wait": 0.2
+    },
+    {
+        "type": "type",
+        "key": "f",
+        "timestamp": 119.01,
+        "wait": 0.13
+    },
+    {
+        "type": "type",
+        "key": "v",
+        "timestamp": 120.11,
+        "wait": 1.1
+    },
+    {
+        "type": "type",
+        "key": "a",
+        "timestamp": 120.19,
+        "wait": 0.08
+    },
+    {
+        "type": "type",
+        "key": "l",
+        "timestamp": 120.33,
+        "wait": 0.14
+    },
+    {
+        "type": "type",
+        "key": "c",
+        "timestamp": 120.49,
+        "wait": 0.16
+    },
+    {
+        "type": "type",
+        "key": "u",
+        "timestamp": 120.66,
+        "wait": 0.17
+    },
+    {
+        "type": "key",
+        "key": "caps_lock",
+        "timestamp": 121.24,
+        "wait": 0.58
+    },
+    {
+        "type": "click",
+        "x": 1856,
+        "y": 954,
+        "button": "left",
+        "timestamp": 122.36,
+        "wait": 1.12
+    },
+    {
+        "type": "click",
+        "x": 1769,
+        "y": 917,
+        "button": "left",
+        "timestamp": 122.92,
+        "wait": 0.56
+    },
+    {
+        "type": "click",
+        "x": 292,
+        "y": 84,
+        "button": "left",
+        "timestamp": 124.59,
+        "wait": 1.67
+    },
+    {
+        "type": "click",
+        "x": 1684,
+        "y": 194,
+        "button": "left",
+        "timestamp": 125.99,
+        "wait": 1.4
+    },
+    {
+        "type": "click",
+        "x": 1772,
+        "y": 81,
+        "button": "left",
+        "timestamp": 126.72,
+        "wait": 0.73
+    },
+    {
+        "type": "click",
+        "x": 1635,
+        "y": 914,
+        "button": "left",
+        "timestamp": 127.82,
+        "wait": 1.1
+    },
+    {
+        "type": "click",
+        "x": 1205,
+        "y": 676,
+        "button": "left",
+        "timestamp": 128.69,
+        "wait": 0.87
+    },
+    {
+        "type": "click",
+        "x": 1532,
+        "y": 860,
+        "button": "left",
+        "timestamp": 140.46,
+        "wait": 11.77
+    }
+]
